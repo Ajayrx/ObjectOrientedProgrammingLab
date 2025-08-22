@@ -1,4 +1,4 @@
-```html
+
 <h1 align="center">📘 Java OOP Lab Manual</h1>
 
 <p align="center">
@@ -103,6 +103,5 @@
 ---
 
 <p align="center">✨ <em>End of Java OOP Lab Manual</em> ✨</p>
-```
 
-`<!DOCTYPE html>`
+
